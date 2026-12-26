@@ -39,8 +39,5 @@ class FoodItem extends Product
         return parent::getSummary()
             . " | Expiry Date: " . $this->expiryDate;
     }
-    public function getSku(): string
-{
-    return "TEST";
 }
-}
+
