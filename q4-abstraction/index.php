@@ -73,3 +73,4 @@ $reflection = new ReflectionClass(ReportExporter::class);
 if ($reflection->isAbstract()) {
     echo "ReportExporter is abstract and cannot be instantiated." . PHP_EOL;
 }
+
